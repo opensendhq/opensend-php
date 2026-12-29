@@ -6,10 +6,10 @@ namespace OpenSend;
 
 final class Constants
 {
-    public const VERSION = '1.2.0';
+    public const VERSION = '1.3.0';
     public const SIGNATURE_HEADER = 'opensend-signature';
     public const NAME = 'OpenSend';
-    public const AGENT = 'opensend-php/1.2.0';
+    public const AGENT = 'opensend-php/1.3.0';
     public const DEFAULT_URL = 'https://api.opensend.sh';
     public const KEY_ENV = 'OPENSEND_API_KEY';
     public const URL_ENV = 'OPENSEND_API_URL';
@@ -64,6 +64,10 @@ final class Constants
         'topics.list' => ['limit', 'offset', 'after', 'before'],
         'suppressions.list' => ['limit', 'cursor'],
         'inbound.list' => ['limit', 'offset', 'after', 'before'],
+        'inboxes.list' => ['limit', 'offset', 'after', 'before'],
+        'threads.list' => ['limit', 'offset', 'after', 'before'],
+        'threads.emails' => ['limit', 'offset', 'after', 'before'],
+        'drafts.list' => ['limit', 'offset', 'after', 'before'],
         'logs.list' => ['limit', 'offset', 'after', 'before'],
         'members.list' => ['limit', 'offset', 'after', 'before'],
     ];
